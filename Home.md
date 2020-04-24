@@ -43,7 +43,7 @@ My opinion is that the movement and intensity can be reported on CB currently an
 ```
 If we need to report several CBs, where should be movment reported?
 ### Proposals
-* The workaround is to report the same movement and intensity on all SIGMETEvolvingCondition elements. Of course, it can be confusing, therefore I think we should fix it in next release.
+* The workaround is to report the same movement and intensity on all SIGMETEvolvingCondition elements. Of course, it can be confusing, therefore I think we should fix it in next release. This should be mentioned in TAC-to-XML-Guidance.txt.
 * The next release fix should move movement and intensity to <iwxxm:tropicalCyclonePosition/>
 ```XML
 <iwxxm:TropicalCycloneSIGMET>
